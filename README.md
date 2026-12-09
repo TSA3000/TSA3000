@@ -76,7 +76,7 @@
   <img src="https://img.shields.io/badge/Forks-1-green?style=for-the-badge&logo=git" />
 </p>
 
-<p align="center"><sub>🕒 Last push: <b><a href="https://github.com/TSA3000/ha-fuelpilot">ha-fuelpilot</a></b> · 1 month ago · auto-updated 2026-12-08 17:51 UTC</sub></p>
+<p align="center"><sub>🕒 Last push: <b><a href="https://github.com/TSA3000/ha-fuelpilot">ha-fuelpilot</a></b> · 1 month ago · auto-updated 2026-12-09 03:25 UTC</sub></p>
 
 <!-- STATS:END -->
 
@@ -107,8 +107,6 @@
 <!-- ACTIVITY:START -->
 
 1. ⭐ Starred [colibri](https://github.com/JustVugg/colibri) · <sub>4 weeks ago</sub>
-2. 🐛 Assigned issue #1 in [deluge-remote-modern](https://github.com/TSA3000/deluge-remote-modern) · <sub>1 month ago</sub>
-3. 🐛 Labeled issue #1 in [deluge-remote-modern](https://github.com/TSA3000/deluge-remote-modern) · <sub>1 month ago</sub>
 
 <!-- ACTIVITY:END -->
 
