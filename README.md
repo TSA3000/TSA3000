@@ -76,7 +76,7 @@
   <img src="https://img.shields.io/badge/Forks-1-green?style=for-the-badge&logo=git" />
 </p>
 
-<p align="center"><sub>🕒 Last push: <b><a href="https://github.com/TSA3000/ha-fuelpilot">ha-fuelpilot</a></b> · 1 month ago · auto-updated 2026-12-13 12:17 UTC</sub></p>
+<p align="center"><sub>🕒 Last push: <b><a href="https://github.com/TSA3000/ha-fuelpilot">ha-fuelpilot</a></b> · 1 month ago · auto-updated 2026-12-14 07:28 UTC</sub></p>
 
 <!-- STATS:END -->
 
@@ -94,7 +94,7 @@
 | [**ha-pillpilot**](https://github.com/TSA3000/ha-pillpilot) | Per-person medication tracking for Home Assistant. In-panel UI, multi-prescription schedules, dose history, automation events. Swedish medicines list bundled. | 11 | `Python` | 4 months ago | [🐛 Issue](https://github.com/TSA3000/ha-pillpilot/issues/new) |
 | [**ha-elprisetjustnu**](https://github.com/TSA3000/ha-elprisetjustnu) | ⚡ Home Assistant custom integration for real-time Swedish electricity prices (SE1-SE4) via Elpriset Just Nu. Tracks current, highest, and lowest daily prices in öre/kWh with full 15-minute interval support. | 3 | `Python` | 4 months ago | [🐛 Issue](https://github.com/TSA3000/ha-elprisetjustnu/issues/new) |
 | [**deluge-yarss2-webui**](https://github.com/TSA3000/deluge-yarss2-webui) | YaRSS2 Deluge plugin fork with WebUI support. | 4 | `Python` | 7 months ago | [🐛 Issue](https://github.com/TSA3000/deluge-yarss2-webui/issues/new) |
-| [**homelab-scripts**](https://github.com/TSA3000/homelab-scripts) | One-click Prowlarr installer/uninstaller for Ubuntu Server with systemd integration | 1 | `Shell` | 7 months ago | [🐛 Issue](https://github.com/TSA3000/homelab-scripts/issues/new) |
+| [**homelab-scripts**](https://github.com/TSA3000/homelab-scripts) | One-click Prowlarr installer/uninstaller for Ubuntu Server with systemd integration | 1 | `Shell` | 8 months ago | [🐛 Issue](https://github.com/TSA3000/homelab-scripts/issues/new) |
 
 ➡️ [See all repositories](https://github.com/TSA3000?tab=repositories)
 
